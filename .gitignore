@@ -2,3 +2,12 @@
 __pycache__/
 *.pyc
 .env
+
+# IDE-uri
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
